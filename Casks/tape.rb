@@ -15,7 +15,7 @@ cask "tape" do
 
   depends_on arch: :arm64
   depends_on formula: "ffmpeg"
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Tape.app"
 
