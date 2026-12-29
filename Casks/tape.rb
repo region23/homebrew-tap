@@ -1,6 +1,6 @@
 cask "tape" do
-  version "0.1.0"
-  sha256 "5ed6c7b7e9409fa0c9f741f052c27148360e6b8a5a3e1f4101b2e6f7053f25df"
+  version "0.1.1"
+  sha256 "33f8315f2e05c0ca0c6a209e5f78e681ececd733f163da42fecfa7f453c25c6a"
 
   url "https://github.com/region23/tape/releases/download/v#{version}/Tape-#{version}.zip",
       verified: "github.com/region23/tape/"
